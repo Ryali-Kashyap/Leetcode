@@ -20,7 +20,7 @@ This repo holds my **Problem of the Day (POTD)** solutions whenever I solve them
 leetcode/
 │
 ├── POTD/
-│   ├── 2026-12-05_ProblemName/
+│   ├── DD-MM-YYYY_ProblemName/
 │   │   └── Solution.java
 │   └── ...
 │
